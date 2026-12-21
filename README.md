@@ -14,7 +14,6 @@ I'm building my knowledge of GMP, 21 CFR Part 11, GAMP 5, data integrity and com
 ### Currently
 - In Year 3 of a BEng (Hons) in Automation Engineering
 - Starting an industrial placement in pharmaceutical automation and validation in 2027
-- Adding PLC and ladder logic projects to this profile
 
 ### Projects
 - [Linux Times Tables](https://github.com/Standerus/linux-times-tables): Bash maths learning programme for primary schools
