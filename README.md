@@ -17,8 +17,9 @@ I'm building my knowledge of GMP, 21 CFR Part 11, GAMP 5, data integrity and com
 - Adding PLC and ladder logic projects to this profile
 
 ### Projects
-- [Linux Times Tables](https://github.com/Standerus/linux-times-tables): Bash maths learning programme for primary schools
-- [OOP C++ Project](https://github.com/Standerus/OOP_Project): object-oriented maths learning and quiz application
+- [L298N Motor Controller](https://github.com/Standerus/L298N_Motor_Controller): Arduino DC motor speed and direction control through an L298N H-bridge, with PWM speed control and a debounced direction button
+- [Times Tables Learning System](https://github.com/Standerus/Times_Tables_Multilang): one maths quiz application rebuilt in four versions (procedural C++, object-oriented C++, Bash and Python with a Tkinter GUI) to compare languages and approaches
+- [Lotto C Project](https://github.com/Standerus/Lotto_C_Project): console lottery programme in C with input validation and modular functions
 
 ### Contact
 [LinkedIn](https://www.linkedin.com/in/standerus) · hugostandera2004@gmail.com
