@@ -6,6 +6,7 @@ Automation Engineering student at South East Technological University (SETU), Ir
 - **PLC programming:** Siemens TIA Portal, Mitsubishi GX Works2, CoDeSys, AutomationDirect Do-more Designer
 - **Data acquisition and test:** LabVIEW
 - **Programming:** C/C++, Python, SQL, Bash
+- **Embedded:** Arduino
 - **Interests:** PLC/SCADA systems, machine vision, process control, manufacturing data systems
 
 ### Pharma and validation
@@ -16,8 +17,7 @@ I'm building my knowledge of GMP, 21 CFR Part 11, GAMP 5, data integrity and com
 - Starting an industrial placement in pharmaceutical automation and validation in 2027
 
 ### Projects
-- [Linux Times Tables](https://github.com/Standerus/linux-times-tables): Bash maths learning programme for primary schools
-- [OOP C++ Project](https://github.com/Standerus/OOP_Project): object-oriented maths learning and quiz application
-
-### Contact
-[LinkedIn](https://www.linkedin.com/in/standerus) · hugostandera2004@gmail.com
+- [Washing Machine PLC](https://github.com/Standerus/Washing_Machine_PLC): Do-more ladder logic sequence controller with a state-machine structure, interlocks, fault handling and a simulated process
+- [Times Tables, Four Versions](https://github.com/Standerus/Times_Tables_Multilang): the same maths learning application built in procedural C++, object-oriented C++, Bash and Python
+- [L298N Motor Controller](https://github.com/Standerus/L298N_Motor_Controller): Arduino control of a DC motor, with potentiometer speed control and a push-button input
+- [Lotto C Project](https://github.com/Standerus/Lotto_C_Project): console lottery game in C
